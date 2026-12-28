@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ur">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DawaiInfo — Har Medicine Ki Info</title>
+<meta name="description" content="Kisi bhi medicine ka naam likho — uska kaam, generic naam, side effects aur warnings simple alfaaz mein.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <div class="logo"><span class="logo-mark">✚</span> DawaiInfo</div>
+    <h1>Har medicine ki info,<br>simple alfaaz mein.</h1>
+    <p class="sub">Dawai ka naam likho — uska <b>kaam</b>, <b>generic naam</b>, <b>side effects</b> aur <b>warnings</b> sab milega.</p>
+    <form id="searchForm" class="searchbox" autocomplete="off">
+      <input id="searchInput" type="search" placeholder="Medicine ka naam likho… jese Panadol, Augmentin, Brufen" aria-label="Medicine search">
+      <button type="submit">Search</button>
+    </form>
+    <div class="quick">
+      <span>Popular:</span>
+      <button data-q="Panadol">Panadol</button>
+      <button data-q="Augmentin">Augmentin</button>
+      <button data-q="Brufen">Brufen</button>
+      <button data-q="Flagyl">Flagyl</button>
+      <button data-q="Risek">Risek</button>
+      <button data-q="Rigix">Rigix</button>
+    </div>
+  </div>
+</header>
+
+<div class="warnbar wrap">
+  ⚠️ Ye website sirf <b>info</b> ke liye hai, ilaaj ke liye nahi. Koi bhi dawai doctor ya pharmacist ke mashware ke baghair shuru, band ya change na karo. Emergency mein qareebi hospital jao.
+</div>
+
+<main class="wrap">
+  <section id="onlineSection" hidden>
+    <h2 id="onlineTitle">Online full info</h2>
+    <p class="muted">Official medicine label se liya gaya data (English). Neeche har hissa khol kar parh sakte ho.</p>
+    <div id="onlineResults"></div>
+  </section>
+
+  <section>
+    <h2>Categories</h2>
+    <div id="cats" class="cats"></div>
+  </section>
+
+  <section>
+    <h2 id="listTitle">Aam medicines</h2>
+    <p class="muted" id="listCount"></p>
+    <div id="grid" class="grid"></div>
+    <div id="empty" class="empty" hidden>
+      <p>Ye naam hamari list mein nahi mila.</p>
+      <p class="muted">Upar Search dabao — online database mein har medicine ki full info dhoond kar layenge. Spelling check karke generic naam bhi try karo, jese <b>paracetamol</b>, <b>amoxicillin</b>.</p>
+    </div>
+  </section>
+
+  <section class="how">
+    <h2>Dawai lete waqt 5 zaroori baatein</h2>
+    <ol>
+      <li><b>Expiry date</b> hamesha check karo — expired dawai kabhi na lo.</li>
+      <li><b>Antibiotic</b> ka course doctor ke kehne par poora karo, beech mein na chhoro.</li>
+      <li>Ek hi generic wali do dawaiyan sath na lo — jese Panadol ke sath koi aur paracetamol wali.</li>
+      <li><b>Hamla (pregnant)</b> khawateen aur bachon ke liye har dawai doctor se pooch kar lo.</li>
+      <li>Dawai se rash, saans mein takleef ya soojan ho to foran hospital jao.</li>
+    </ol>
+  </section>
+</main>
+
+<div id="drawer" class="drawer" hidden>
+  <div class="drawer-card">
+    <button id="drawerClose" class="close" aria-label="Band karo">✕</button>
+    <div id="drawerBody"></div>
+  </div>
+</div>
+
+<footer class="wrap">
+  <p><b>DawaiInfo</b> — info ke liye banayi gayi hai. Data: aam medicines ki simple guide + official FDA medicine labels (openFDA).</p>
+  <p class="muted">Dose (kitni leni hai) har mareez ke liye alag hoti hai — wo hamesha doctor/pharmacist se poochho.</p>
+  <button id="shareBtn" class="share">WhatsApp par share karo</button>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
